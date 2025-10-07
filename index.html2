@@ -1,0 +1,16 @@
+ul {
+    font-size: 18px;
+    color: blue;
+}
+</style>
+</head>
+<body>
+    <h1>Lety Cansada é a melhor</h1>
+
+    <ul>
+    <li>Nome: Lety</li>
+    <li>Idade: 18</li>
+    <li>Cidade: Macaúbas</li>
+    </ul>
+    </body>
+    </body>
